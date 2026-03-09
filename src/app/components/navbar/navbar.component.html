@@ -1,0 +1,25 @@
+<nav class="navbar" [class.scrolled]="isScrolled">
+  <div class="container nav-container">
+    <a href="#home" class="logo">
+      <img src="/images/logo.png" alt="Daily Brew Logo" class="nav-logo-img">
+      Daily Brew
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="mobile-menu-btn" [class.active]="isMenuOpen" (click)="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+  <div class="mobile-menu" [class.open]="isMenuOpen">
+    <a href="#about" (click)="toggleMenu()">About</a>
+    <a href="#menu" (click)="toggleMenu()">Menu</a>
+    <a href="#gallery" (click)="toggleMenu()">Gallery</a>
+    <a href="#contact" (click)="toggleMenu()">Contact</a>
+  </div>
+</nav>
